@@ -1235,3 +1235,25 @@ body h2 {
     }
 
 }
+/* ===== FIXED HEADER & NAVBAR ===== */
+
+.header {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 9999;
+}
+
+.navbar {
+    position: fixed;
+    top: 130px;
+    left: 0;
+    width: 100%;
+    z-index: 9998;
+}
+
+/* CONTENT SPACE */
+body {
+    padding-top: 185px !important;
+}
