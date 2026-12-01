@@ -10,105 +10,108 @@
     <link rel="stylesheet" href="CSS/style.css">
 <link rel="stylesheet" href="CSS/responsive.css">
 
-   <style>
-    body {
-        background-color: #EEF7FF;
-        font-family: Arial, sans-serif;
-        text-align: center;
-        color: #34495E;
-    }
+  <style>
+body {
+    background-color: #EEF7FF;
+    font-family: Arial, sans-serif;
+    text-align: center;
+    color: #34495E;
+}
 
-    h1 {
-        color: #527DA5;
-        margin: 30px;
-    }
+h1 {
+    color: #527DA5;
+    margin: 30px;
+}
 
+.products {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    padding: 30px;
+}
+
+.card {
+    background: rgba(255, 255, 255, 0.85);
+    padding: 20px;
+    border-radius: 18px;
+    border: 1px solid #D5E7F5;
+    box-shadow: 0 5px 18px rgba(82, 125, 165, 0.10);
+    transition: all 0.3s ease;
+    box-sizing: border-box;
+}
+
+.card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 12px 28px rgba(82, 125, 165, 0.20);
+    border-color: #A7C9E8;
+}
+
+.card img {
+    width: 100%;
+    height: 180px;
+    object-fit: contain;
+}
+
+.card h3 {
+    color: #527DA5;
+}
+
+button {
+    background: linear-gradient(135deg, #789BBF, #527DA5);
+    color: white;
+    border: none;
+    padding: 10px 18px;
+    border-radius: 20px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+button:hover {
+    background: #365B7D;
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(82, 125, 165, 0.25);
+}
+
+.back-home {
+    display: inline-block;
+    background: #527DA5;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    transition: all 0.3s ease;
+}
+
+.back-home:hover {
+    background: #365B7D;
+    transform: translateY(-2px);
+}
+
+/* TABLET */
+@media screen and (max-width: 900px) {
     .products {
-        display: grid;
-        grid-template-columns: repeat(4, 1fr);
-        gap: 25px;
-        padding: 30px;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
     }
+}
 
-    .card {
-        background: rgba(255, 255, 255, 0.85);
-        padding: 20px;
-        border-radius: 18px;
-        border: 1px solid #D5E7F5;
-        box-shadow: 0 5px 18px rgba(82, 125, 165, 0.10);
-        transition: all 0.3s ease;
-    }
-
-    .card:hover {
-        transform: translateY(-7px);
-        box-shadow: 0 12px 28px rgba(82, 125, 165, 0.20);
-        border-color: #A7C9E8;
-    }
-
-    .card img {
-        width: 100%;
-        height: 180px;
-        object-fit: contain;
-    }
-
-    .card h3 {
-        color: #527DA5;
-    }
-
-    button {
-        background: linear-gradient(135deg, #789BBF, #527DA5);
-        color: white;
-        border: none;
-        padding: 10px 18px;
-        border-radius: 20px;
-        cursor: pointer;
-        transition: all 0.3s ease;
-    }
-
-    button:hover {
-        background: #365B7D;
-        transform: translateY(-2px);
-        box-shadow: 0 5px 15px rgba(82, 125, 165, 0.25);
-    }
-
-    .back-home {
-        display: inline-block;
-        background: #527DA5;
-        color: white;
-        padding: 10px 20px;
-        text-decoration: none;
-        border-radius: 20px;
-        margin-bottom: 20px;
-        transition: all 0.3s ease;
-    }
-
-    .back-home:hover {
-        background: #365B7D;
-        transform: translateY(-2px);
-    }
-
-    @media (max-width: 900px) {
-        .products {
-            grid-template-columns: repeat(2, 1fr);
-        }
-    }
-
-    @media (max-width: 500px) {
+/* MOBILE */
+@media screen and (max-width: 768px) {
     .products {
+        display: grid !important;
         grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 12px;
-        padding: 12px;
+        gap: 12px !important;
+        padding: 12px !important;
     }
 
     .card {
+        width: 100% !important;
+        min-width: 0 !important;
         padding: 10px !important;
-        min-width: 0;
     }
 
     .card img {
-        width: 100%;
-        height: 140px;
-        object-fit: contain;
+        height: 140px !important;
     }
 
     .card h3 {
@@ -123,25 +126,10 @@
         padding: 8px 10px;
         font-size: 12px;
     }
-}
-    @media screen and (max-width: 768px) {
-    .products {
-        display: grid !important;
-        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
-        gap: 12px !important;
-        padding: 12px !important;
-    }
 
-    .card {
-        min-width: 0 !important;
-        width: 100% !important;
-        box-sizing: border-box !important;
-    }
-
-    .card img {
-        width: 100% !important;
-        height: 140px !important;
-        object-fit: contain !important;
+    h1 {
+        font-size: 22px;
+        margin: 20px 10px;
     }
 }
 </style>
