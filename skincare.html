@@ -124,13 +124,24 @@
         font-size: 12px;
     }
 }
-      @media screen and (max-width: 768px) {
+    @media screen and (max-width: 768px) {
     .products {
         display: grid !important;
-        grid-template-columns: repeat(2, 1fr) !important;
+        grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
         gap: 12px !important;
+        padding: 12px !important;
     }
-}
+
+    .card {
+        min-width: 0 !important;
+        width: 100% !important;
+        box-sizing: border-box !important;
+    }
+
+    .card img {
+        width: 100% !important;
+        height: 140px !important;
+        object-fit: contain !important;
     }
 }
 </style>
